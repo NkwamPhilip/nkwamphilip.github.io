@@ -51,13 +51,15 @@ git add . && git commit -m "Update" && git push
   `.ph-row` of `<figure class="ph" style="--ar:W/H">`. Set `--ar` to the photo's
   width ÷ height and the row's `--sum` to the total of its `--ar` values; photos in a row
   then come out the same height. Add `pair` to two portraits that should sit side by side
-  on a phone.
-- **Walkthrough** (the "Walk through the story" button, each chapter's "play from here",
-  or any story photo) is a full-screen player built from the timeline at page load: the
-  chapter's date, title, text, summary boxes and photos, in order. Edit the timeline and the
-  walkthrough follows; there is nothing separate to update. Each chapter plays for at least
-  5.2 s per photo, or longer when its text needs reading time. `#walkthrough-3` opens it at
-  chapter 3, so a chapter can be shared as a link.
+  on a phone. On the page the timeline is folded under "Read the full timeline".
+- **Story player** (`#sx`) sits above the folded timeline and is built from it at page
+  load: the player (`#sp`) shows each chapter's photos with its date and title, and the list
+  beside it (`#sl`) holds each chapter's text, summary boxes and a "play from here" button.
+  Edit the timeline and both follow; there is nothing separate to update. It plays by itself
+  while on screen and pauses when scrolled away or paused by the visitor. Each chapter plays
+  for at least 5.2 s per photo, or longer when its text needs reading time. The corner button
+  (or `F`) makes it full screen; `#walkthrough-3` opens it full screen at chapter 3, so a
+  chapter can be shared as a link.
 - **Academic view** (`?view=academic`, the header button) hides the hero, about, story,
   skills, experience and impact, and shows the short bio in `.ac-hero` followed by
   publications, projects, features, news and contact.
