@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-view="full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects · Philip Nkwam</title>
+<meta name="description" content="Projects in quantitative brain imaging: low-dose amyloid PET, WebMRIQC, MIRAI in Africa, brain tumour segmentation and more.">
+<meta name="author" content="Philip Nkwam">
+<meta name="theme-color" content="#070707">
+<script>/* the saved theme and view are applied before first paint, so nothing flashes */
+(function(){var d=document.documentElement,q=null,v=null,t=null;try{q=new URLSearchParams(location.search).get('view')}catch(e){}try{if(q)localStorage.setItem('view',q);v=localStorage.getItem('view');t=localStorage.getItem('theme')}catch(e){}if((q||v)==='academic')d.setAttribute('data-view','academic');if(t==='light'){d.setAttribute('data-theme','light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#ffffff')}})();
+</script>
+<link rel="canonical" href="https://nkwamphilip.github.io/projects.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects · Philip Nkwam">
+<meta property="og:description" content="Projects in quantitative brain imaging: low-dose amyloid PET, WebMRIQC, MIRAI in Africa, brain tumour segmentation and more.">
+<meta property="og:url" content="https://nkwamphilip.github.io/projects.html">
+<meta property="og:image" content="https://nkwamphilip.github.io/img/portrait.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070707'/%3E%3Cpath d='M8 11l6 5-6 5' fill='none' stroke='%23ededed' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 22h8' stroke='%23ededed' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=20261203">
+</head>
+<body data-page="projects">
+
+<!-- shared defs for the project thumbnails -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="g-ulf" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6e6e6e"/><stop offset=".75" stop-color="#3d3d3d"/><stop offset="1" stop-color="#161616"/>
+    </radialGradient>
+    <pattern id="p-vox" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M7 0H0V7" fill="none" stroke="#0d0d0d" stroke-width="1.2"/></pattern>
+  </defs>
+</svg>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" id="logo">~/philip</a>
+    <button class="view-btn" id="viewBtn" type="button"><span class="l">click to view academic website</span><span class="s">academic view</span></button>
+    <nav class="nav" aria-label="Pages">
+      <div class="set set-full"><a href="about.html">about</a><a href="story.html">story</a><a href="experience.html">experience</a><a href="projects.html" aria-current="page">projects</a><a href="research.html">research</a><a href="awards.html">awards</a><a href="features.html">features</a><a href="impact.html">impact</a><a href="news.html">news</a><a href="contact.html">contact</a></div>
+      <div class="set set-ac"><a href="index.html">about</a><a href="research.html">publications</a><a href="awards.html">awards</a><a href="projects.html" aria-current="page">projects</a><a href="features.html">features</a><a href="news.html">news</a><a href="contact.html">contact</a></div>
+      <a class="cv-btn" href="cv.pdf" target="_blank" rel="noopener">cv.pdf</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false" aria-label="Light theme" title="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav">[ menu ]</button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <div class="set set-full"><a href="about.html">about</a><a href="story.html">story</a><a href="experience.html">experience</a><a href="projects.html" aria-current="page">projects</a><a href="research.html">research</a><a href="awards.html">awards</a><a href="features.html">features</a><a href="impact.html">impact</a><a href="news.html">news</a><a href="contact.html">contact</a></div>
+  <div class="set set-ac"><a href="index.html">about</a><a href="research.html">publications</a><a href="awards.html">awards</a><a href="projects.html" aria-current="page">projects</a><a href="features.html">features</a><a href="news.html">news</a><a href="contact.html">contact</a></div>
+  <a class="cv-btn" href="cv.pdf" target="_blank" rel="noopener">cv.pdf</a>
+</div>
+
+<main class="page">
+
+<section class="sec" id="projects" data-sec>
+  <div class="wrap">
+    <div class="sh rv"><span class="sn">04</span><h1>projects</h1><span class="rule"></span></div>
+
+    <article class="pj rv">
+      <div class="pj-th img"><img src="img/lowdose-pet.png" alt="A low-dose amyloid PET slice" width="194" height="264" loading="lazy"></div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">low-dose amyloid PET</span><span class="pj-yr">2026</span></div>
+        <h3>How little dose does amyloid PET need?</h3>
+        <p class="pj-by">Philip Nkwam <span>· with David Cash, James Cole and Udunna Anazodo, UCL</span></p>
+        <p>An end-to-end pipeline that reconstructs [¹⁸F]florbetapir PET/MR from raw list-mode events with
+          <a class="lk" href="https://github.com/NiftyPET/NiftyPET" target="_blank" rel="noopener">NiftyPET</a>, then thins the data in time
+          and resamples it with a Poisson bootstrap to find where regional amyloid measurements stop being trustworthy. More
+          than 12,000 GPU reconstructions, a cross-tracer deep-learning denoiser judged against an empirically measured noise
+          floor, and validation against an independent reconstruction of the same
+          <a class="lk" href="https://www.ucl.ac.uk/brain-sciences/ion/research/research-centres/dementia-research-centre/research-clinical-trials/insight-46" target="_blank" rel="noopener">Insight 46</a> cohort.</p>
+        <div class="links">
+          <a href="https://manifold.cs.ucl.ac.uk/" target="_blank" rel="noopener">MANIFOLD Lab ↗</a>
+          <a href="https://www.ucl.ac.uk/hawkes-institute" target="_blank" rel="noopener">UCL Hawkes Institute ↗</a>
+          <a href="https://github.com/NiftyPET/NiftyPET" target="_blank" rel="noopener">NiftyPET ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pj rv">
+      <div class="pj-th">
+        <svg viewBox="0 0 160 120" role="img" aria-label="A browser window showing MRI quality metrics">
+          <rect x="14" y="14" width="132" height="92" rx="3" fill="#101010" stroke="#363636"/>
+          <path d="M14 28h132" stroke="#262626"/>
+          <circle cx="22" cy="21" r="2" fill="#444"/><circle cx="29" cy="21" r="2" fill="#444"/><circle cx="36" cy="21" r="2" fill="#bdbdbd"/>
+          <rect x="46" y="18" width="88" height="6" rx="3" fill="#1c1c1c"/>
+          <g font-family="JetBrains Mono,monospace" font-size="7" fill="#8f8f8f">
+            <text x="24" y="44">SNR</text><rect x="58" y="38.5" width="74" height="6" fill="#222"/><rect x="58" y="38.5" width="60" height="6" fill="#d9d9d9"/>
+            <text x="24" y="57">CNR</text><rect x="58" y="51.5" width="74" height="6" fill="#222"/><rect x="58" y="51.5" width="44" height="6" fill="#bdbdbd"/>
+            <text x="24" y="70">FD</text><rect x="58" y="64.5" width="74" height="6" fill="#222"/><rect x="58" y="64.5" width="18" height="6" fill="#8f8f8f"/>
+            <text x="24" y="83">DVARS</text><rect x="58" y="77.5" width="74" height="6" fill="#222"/><rect x="58" y="77.5" width="30" height="6" fill="#a8a8a8"/>
+            <text x="24" y="98" fill="#d9d9d9">✓ T1 · 5–10 min · no HPC</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">MRI quality control</span><span class="pj-yr">2025 – Present</span></div>
+        <h3><a href="https://webmriqc.mailab.io/" target="_blank" rel="noopener">WebMRIQC ↗</a></h3>
+        <p class="pj-by">Philip Nkwam, Ifeoluwa Oladeji, Sekinat Zurakat-Aderibigbe <span>… Udunna Anazodo</span></p>
+        <p><a class="lk" href="https://mriqc.readthedocs.io/" target="_blank" rel="noopener">MRIQC</a>, the field standard for automated MRI
+          quality assessment, assumes an HPC cluster. WebMRIQC runs it from the browser instead, with DICOM-to-BIDS conversion
+          built in and SNR, CNR, FD and DVARS extracted in 5–10 minutes per T1 over an ordinary connection. Used in the
+          <a class="lk" href="https://event.fourwaves.com/swim/pages" target="_blank" rel="noopener">SWiM Program 2026</a>; my undergraduate
+          thesis, accepted at <a class="lk" href="https://mirasol.rise-miccai.org/" target="_blank" rel="noopener">MICCAI MIRASOL 2026</a>.
+          Validated against native MRIQC on BraTS-Africa and BraTS 2021 data, it showed near-perfect agreement across all quality metrics.</p>
+        <div class="links">
+          <a href="https://webmriqc.mailab.io/" target="_blank" rel="noopener">Tool ↗</a>
+          <a href="https://github.com/CAMERA-MRI/WebMRIqc" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://drive.google.com/file/d/1lFqyB-Ef1ICg3dOUFMI3Ax777JAgcjWt/view?usp=sharing" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://www.axonlab.org/allnews.html#congratulations-to-philip-nkwam-on-webmriqc-accepted-at-the-miccai-2026-mirasol-workshop" target="_blank" rel="noopener">Axon Lab feature ↗</a>
+          <a href="https://mailab.io/" target="_blank" rel="noopener">MAILAB ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pj rv">
+      <div class="pj-th">
+        <svg viewBox="0 0 160 120" role="img" aria-label="A risk curve rising over five years">
+          <g stroke="#262626"><path d="M26 34h120M26 54h120M26 74h120" stroke-dasharray="2 3"/></g>
+          <path d="M26 14v80h120" fill="none" stroke="#3a3a3a"/>
+          <polyline points="34,90 60,86 86,80 112,73 138,65" fill="none" stroke="#5a5a5a" stroke-dasharray="3 3"/>
+          <polyline points="34,86 60,76 86,62 112,46 138,26" fill="none" stroke="#e0e0e0" stroke-width="1.6"/>
+          <g fill="#e0e0e0"><circle cx="34" cy="86" r="2.4"/><circle cx="60" cy="76" r="2.4"/><circle cx="86" cy="62" r="2.4"/><circle cx="112" cy="46" r="2.4"/><circle cx="138" cy="26" r="2.4"/></g>
+          <g font-family="JetBrains Mono,monospace" font-size="7" fill="#8f8f8f" text-anchor="middle">
+            <text x="34" y="105">1y</text><text x="60" y="105">2y</text><text x="86" y="105">3y</text><text x="112" y="105">4y</text><text x="138" y="105">5y</text>
+            <text x="16" y="56" transform="rotate(-90 16 56)">risk</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">external validation</span><span class="pj-yr">2022 – 2025</span></div>
+        <h3>Does MIRAI hold in Africa?</h3>
+        <p class="pj-by">Philip Nkwam, Ifeoluwa Amure, Maruf Adewole <span>… Kingsley Ndoh · with MIT CSAIL</span></p>
+        <p>External validation of <a class="lk" href="https://github.com/yala/Mirai" target="_blank" rel="noopener">MIRAI</a>, a deep-learning
+          breast-cancer risk model developed at <a class="lk" href="https://www.csail.mit.edu/" target="_blank" rel="noopener">MIT CSAIL</a>
+          and the <a class="lk" href="https://jclinic.mit.edu/" target="_blank" rel="noopener">Jameel Clinic</a>, on African mammography it
+          never saw in training. Curated 3,325 patients across six institutions in Nigeria, Kenya and Uganda down to 89 high-quality paired scans, and traced
+          a loss of performance to missing view-position metadata. Run with the
+          <a class="lk" href="https://stcyrilfoundation.org/" target="_blank" rel="noopener">St Cyril Cancer Treatment Foundation</a> and
+          funded by a ₦6M ACTS Foundation grant; the
+          <a class="lk" href="https://conferences.miccai.org/2026/en/OPEN-DATA.html" target="_blank" rel="noopener">MICCAI Open Data Large Grant</a>
+          (2026) will publish the data openly.</p>
+        <div class="links">
+          <a href="https://drive.google.com/file/d/1IbM-f5k-k_M-SGff2L8qt87zb--0ivk6/view?usp=sharing" target="_blank" rel="noopener">AORTIC abstract ↗</a>
+          <a href="https://github.com/yala/Mirai" target="_blank" rel="noopener">MIRAI ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pj rv">
+      <div class="pj-th">
+        <svg viewBox="0 0 160 120" role="img" aria-label="A brain outline with a segmented tumour">
+          <ellipse cx="80" cy="60" rx="48" ry="42" fill="#141414" stroke="#4a4a4a"/>
+          <path d="M80 19c-3 14 3 27-1 41s3 28 1 41" fill="none" stroke="#2a2a2a"/>
+          <path d="M88 38c11-9 31-3 31 12 2 15-11 24-24 19-11-3-16-19-7-31z" fill="#353535"/>
+          <path d="M96 44c7-4 15 0 15 8 0 8-8 11-13 8-6-3-7-11-2-16z" fill="#8a8a8a"/>
+          <path d="M96 44c7-4 15 0 15 8 0 8-8 11-13 8-6-3-7-11-2-16z" fill="none" stroke="#ececec" stroke-width="1.4"/>
+          <text x="146" y="110" font-family="JetBrains Mono,monospace" font-size="7" fill="#d9d9d9" text-anchor="end">dice 0.73</text>
+        </svg>
+      </div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">brain tumour segmentation</span><span class="pj-yr">2024 – 2025</span></div>
+        <h3>Swin-UNETR for glioma, on African data</h3>
+        <p class="pj-by">SPARK Academy team of 12 <span>· led by Philip Nkwam</span></p>
+        <p>Vision-transformer segmentation of adult glioma for the
+          <a class="lk" href="https://www.synapse.org/brats2024" target="_blank" rel="noopener">BraTS-Africa</a> challenge at
+          <a class="lk" href="https://conferences.miccai.org/2024/en/" target="_blank" rel="noopener">MICCAI 2024</a>, using Swin-UNETR with
+          transfer learning and domain adaptation, reaching a Dice score of 0.73. A follow-up benchmark of Swin-UNETR on
+          sub-Saharan African datasets, which I supervised as senior author, went to the ARN Conference 2025.</p>
+        <div class="links">
+          <a href="https://drive.google.com/file/d/1ZcLwvMPwNmcyAQvOROD9AibvvxNgEYt6/view?usp=sharing" target="_blank" rel="noopener">Benchmark paper ↗</a>
+          <a href="https://www.cameramriafrica.org/spark" target="_blank" rel="noopener">SPARK Academy ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pj rv">
+      <div class="pj-th">
+        <svg viewBox="0 0 160 120" role="img" aria-label="A coarse low-field brain image with outlined deep structures">
+          <ellipse cx="80" cy="58" rx="46" ry="40" fill="url(#g-ulf)"/>
+          <rect x="34" y="18" width="92" height="80" fill="url(#p-vox)"/>
+          <ellipse cx="69" cy="50" rx="6" ry="8" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+          <ellipse cx="91" cy="50" rx="6" ry="8" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+          <path d="M56 70c6-7 14-6 18-1-5 6-12 6-18 1z" fill="none" stroke="#ececec" stroke-width="1.4"/>
+          <path d="M104 70c-6-7-14-6-18-1 5 6 12 6 18 1z" fill="none" stroke="#ececec" stroke-width="1.4"/>
+          <text x="14" y="16" font-family="JetBrains Mono,monospace" font-size="7" fill="#d9d9d9">64 mT</text>
+        </svg>
+      </div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">ultra-low-field MRI</span><span class="pj-yr">2025 – 2026</span></div>
+        <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-14417-1_9" target="_blank" rel="noopener">Paediatric hippocampus &amp; basal ganglia at ultra-low field ↗</a></h3>
+        <p class="pj-by">Toufiq Musa, Philip Nkwam, Ajay Sharma</p>
+        <p>Automated segmentation of the hippocampus and basal ganglia in paediatric ultra-low-field MRI for the
+          <a class="lk" href="https://www.synapse.org/Synapse:syn65670170/wiki/631438" target="_blank" rel="noopener">LISA challenge</a> at
+          <a class="lk" href="https://conferences.miccai.org/2025/en/" target="_blank" rel="noopener">MICCAI 2025</a>, at the field strength most
+          likely to be available across the continent. Published in the Springer workshop proceedings and extended at
+          <a class="lk" href="https://www.ismrm.org/26m/" target="_blank" rel="noopener">ISMRM 2026</a> in Cape Town.</p>
+        <div class="links">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-032-14417-1_9" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://drive.google.com/file/d/1WGWEBYYQ45ymM-Vlt1v0bQa5C110BDLz/view?usp=sharing" target="_blank" rel="noopener">ISMRM abstract ↗</a>
+          <a href="https://www.synapse.org/Synapse:syn65670170/wiki/631438" target="_blank" rel="noopener">LISA challenge ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pj rv">
+      <div class="pj-th">
+        <svg viewBox="0 0 160 120" role="img" aria-label="A network of connected brain regions">
+          <ellipse cx="80" cy="60" rx="50" ry="40" fill="none" stroke="#2a2a2a" stroke-dasharray="3 3"/>
+          <g stroke="#4a4a4a" stroke-width="1">
+            <path d="M44 52L58 34L80 28L102 34L116 52L110 76L92 88L68 88L50 76Z"/>
+            <path d="M58 34L80 60L102 34M50 76L80 60L110 76M44 52L80 60L116 52M68 88L80 60L92 88"/>
+          </g>
+          <g stroke="#d6d6d6" stroke-width="1.4"><path d="M58 34L80 60L110 76M44 52L68 88"/></g>
+          <g fill="#d9d9d9"><circle cx="80" cy="60" r="3.4"/><circle cx="58" cy="34" r="2.8"/><circle cx="110" cy="76" r="2.8"/><circle cx="44" cy="52" r="2.8"/><circle cx="68" cy="88" r="2.8"/></g>
+          <g fill="#7a7a7a"><circle cx="80" cy="28" r="2.2"/><circle cx="102" cy="34" r="2.2"/><circle cx="116" cy="52" r="2.2"/><circle cx="92" cy="88" r="2.2"/><circle cx="50" cy="76" r="2.2"/></g>
+          <text x="146" y="112" font-family="JetBrains Mono,monospace" font-size="7" fill="#d9d9d9" text-anchor="end">rs-fMRI · CVR</text>
+        </svg>
+      </div>
+      <div>
+        <div class="pj-top"><span class="pj-cat">reproducible pipelines</span><span class="pj-yr">2024 – Present</span></div>
+        <h3>CONNExIN</h3>
+        <p class="pj-by">Philip Nkwam, Channelle Tham, Ethan Draper <span>… Udunna Anazodo, Abdalla Z. Mohamed</span></p>
+        <p>rs-fMRI preprocessing and analysis plus cerebrovascular reactivity mapping for African dementia research,
+          validated on <a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12477627/" target="_blank" rel="noopener">PREVENT-AD</a>
+          and packaged for <a class="lk" href="https://neurodesk.org/" target="_blank" rel="noopener">Neurodesk</a> on Google Colab so a
+          researcher without institutional compute can reproduce the full analysis. Presented as an oral at the
+          <a class="lk" href="https://event.fourwaves.com/ismrmac/pages" target="_blank" rel="noopener">ISMRM African Chapter</a> meeting in 2025
+          and at AAIC 2025, with a lightning oral at AAIC Neuroscience Next 2026.</p>
+        <div class="links">
+          <a href="https://www.youtube.com/watch?v=TU92zJjCguc" target="_blank" rel="noopener">ISMRM African Chapter talk ↗</a>
+          <a href="https://cds.ismrm.org/protected/Perfusion25/abstracts/Tham.pdf" target="_blank" rel="noopener">Perfusion abstract ↗</a>
+          <a href="https://docs.google.com/presentation/d/1HutXl75IkPxN1Zb_wprGBnpWtDWdMkTLwRyBsNVu2D0/edit?usp=sharing" target="_blank" rel="noopener">Slides ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<nav class="pager wrap" aria-label="More pages"><a class="pg-prev" href="experience.html"><span>← previous</span><b>03 experience</b></a><a class="pg-next" href="research.html"><span>next →</span><b>05 research</b></a></nav>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap"><p>© 2026 Philip Nkwam · Computational Imaging Researcher.</p></div>
+</footer>
+
+<script src="assets/site.js?v=20261203"></script>
+</body>
+</html>
