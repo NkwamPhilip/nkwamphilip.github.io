@@ -38,11 +38,19 @@ git add . && git commit -m "Update" && git push
 
 ## Editing notes
 
-- **Look**: dark, terminal-style, one page. Colours and fonts are CSS custom properties in
-  the `:root` block at the top of `<style>` (JetBrains Mono for structure, Work Sans for
-  reading). There is no light theme.
-- **Sections** are numbered `01`–`10` in the HTML; the script renumbers whichever are
-  visible, so adding or removing a section keeps the numbers in order.
+- **Look**: dark, terminal-style, one page. Colours and fonts are CSS custom properties at
+  the top of `<style>` (JetBrains Mono for structure, Work Sans for reading).
+- **Light theme**: the sun/moon button in the header sets `data-theme="light"` on `<html>` and
+  remembers the choice in the visitor's browser; dark is the default. The light colours are the
+  `[data-theme="light"]` block under the dark ones. The story player stays dark in both themes,
+  like a video player, and so does its full-screen view.
+- **Sections** are numbered in the HTML; the script renumbers whichever are visible, so adding
+  or removing a section keeps the numbers in order.
+- **Long lists fold**: a container with `data-fold="N"` shows its first N items and puts the rest
+  behind a "show all" button (`data-noun` names them). Used on news, conference abstracts and
+  talks. Projects and the two feature stories sit two to a row on wide screens.
+- **Awards** (`#awards`) lists prizes, stipends, grants and funding, newest first. It also shows
+  in the academic view, straight after publications.
 - **Links**: every person and organisation named in running text is an `<a class="hl">`
   (mono) or `<a class="lk">` (body font) with a dotted underline. UCL people link to their
   `profiles.ucl.ac.uk` pages.
@@ -62,7 +70,7 @@ git add . && git commit -m "Update" && git push
   chapter can be shared as a link.
 - **Academic view** (`?view=academic`, the header button) hides the hero, about, story,
   skills, experience and impact, and shows the short bio in `.ac-hero` followed by
-  publications, projects, features, news and contact.
+  publications, awards, projects, features, news and contact.
 - **CV**: drop a file named `cv.pdf` in this folder and the `cv.pdf` buttons appear on
   their own; without it they stay hidden.
 - **Portrait**: `img/portrait.jpg` is a square crop of `phil.png` (the desk photo with the PET
