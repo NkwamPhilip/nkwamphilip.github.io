@@ -4,7 +4,7 @@ Personal research site — Philip Nkwam. Static: a few HTML pages, one styleshee
 folder of photos. No build step and no dependencies; Google Fonts is the only external request.
 
 ```
-index.html        home: the intro (or the short academic bio) and a map of the other pages
+index.html        home: the intro (or the short academic bio), the latest news and a map of the other pages
 about.html        about, with skills underneath
 story.html        the story player, with the full photo timeline folded under it
 experience.html   projects.html   research.html   awards.html
@@ -63,6 +63,9 @@ git add . && git commit -m "Update" && git push
   contact. `?view=academic` on any page switches it on, so it can be shared as a link.
 - **Old links**: the site used to be one long page. The home page forwards its old anchors
   (`/#research`, `/#contact`, `/#walkthrough-3`, …) to the matching pages.
+- **News**: `news.html` holds every update, newest first. The newest five are also copied into
+  "latest news" on the home page, under the intro. When you add an item, put it at the top of both
+  lists, then delete the last item of the home page's list so it keeps five.
 - **Long lists fold**: a container with `data-fold="N"` shows its first N items and puts the rest
   behind a "show all" button (`data-noun` names them). Used on news, conference abstracts and
   talks. Projects and the two feature stories sit two to a row on wide screens.
